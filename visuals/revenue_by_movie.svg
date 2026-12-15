@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="400" viewBox="0 0 820 400">
+<rect width="100%" height="100%" fill="#0f172a" rx="12"/>
+<text x="36" y="34" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Total Revenue by Movie (Tickets + Concessions)</text>
+<text x="36" y="54" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Starlight Cinemas — H1 2025 (2,160 Screenings)</text>
+<text x="143" y="96.0" text-anchor="end" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="12">Velocity Strike</text>
+<rect x="155" y="80.8" width="495.7" height="22.3" rx="5" fill="#a78bfa"/>
+<text x="658.7" y="96.0" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">$698k</text>
+<text x="143" y="132.0" text-anchor="end" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="12">Solaris Horizon</text>
+<rect x="155" y="116.8" width="448.0" height="22.3" rx="5" fill="#a78bfa"/>
+<text x="611.0" y="132.0" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">$631k</text>
+<text x="143" y="168.0" text-anchor="end" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="12">Paws in Paris</text>
+<rect x="155" y="152.8" width="430.1" height="22.3" rx="5" fill="#a78bfa"/>
+<text x="593.1" y="168.0" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">$606k</text>
+<text x="143" y="204.0" text-anchor="end" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="12">Iron Odyssey</text>
+<rect x="155" y="188.8" width="316.3" height="22.3" rx="5" fill="#a78bfa"/>
+<text x="479.3" y="204.0" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">$445k</text>
+<text x="143" y="240.0" text-anchor="end" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="12">Cloud Kingdom</text>
+<rect x="155" y="224.8" width="310.7" height="22.3" rx="5" fill="#a78bfa"/>
+<text x="473.7" y="240.0" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">$438k</text>
+<text x="143" y="276.0" text-anchor="end" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="12">Midnight Hollow</text>
+<rect x="155" y="260.8" width="266.3" height="22.3" rx="5" fill="#a78bfa"/>
+<text x="429.3" y="276.0" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">$375k</text>
+<text x="143" y="312.0" text-anchor="end" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="12">Laugh Track</text>
+<rect x="155" y="296.8" width="260.1" height="22.3" rx="5" fill="#a78bfa"/>
+<text x="423.1" y="312.0" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">$366k</text>
+<text x="143" y="348.0" text-anchor="end" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="12">The Last Violin</text>
+<rect x="155" y="332.8" width="205.0" height="22.3" rx="5" fill="#a78bfa"/>
+<text x="368.0" y="348.0" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">$289k</text>
+</svg>

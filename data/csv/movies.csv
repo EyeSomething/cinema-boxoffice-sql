@@ -1,0 +1,9 @@
+movie_id,title,genre,runtime_min,rating
+1,Solaris Horizon,Sci-Fi,142,PG-13
+2,Velocity Strike,Action,128,PG-13
+3,Paws in Paris,Animation,96,PG
+4,The Last Violin,Drama,118,PG-13
+5,Midnight Hollow,Horror,104,R
+6,Laugh Track,Comedy,102,PG-13
+7,Iron Odyssey,Action,136,PG-13
+8,Cloud Kingdom,Animation,98,G

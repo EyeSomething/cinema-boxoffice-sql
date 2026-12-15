@@ -1,0 +1,4 @@
+showtime_slot,total_screenings,tickets_sold,total_seats_available,seat_occupancy_pct,box_office_revenue
+Evening,720,79491,97200,81.8,1350262.5
+Matinee,720,49254,97200,50.7,693190.0
+Late Night,720,42690,97200,43.9,731012.0

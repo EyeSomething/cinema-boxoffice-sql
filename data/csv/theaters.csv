@@ -1,0 +1,5 @@
+theater_id,theater_name,format,seat_capacity
+1,Hall 1,Standard,120
+2,Hall 2,Standard,100
+3,Hall 3,Dolby,140
+4,IMAX Grand,IMAX,180

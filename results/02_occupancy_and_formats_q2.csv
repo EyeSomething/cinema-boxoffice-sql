@@ -1,0 +1,4 @@
+format,screenings,total_tickets,avg_ticket_price,seat_occupancy_pct,box_office_revenue
+IMAX,540,60906,19.5,62.7,1195446.0
+Standard,1080,65151,12.5,54.8,823948.5
+Dolby,540,45378,16.5,60.0,755070.0
